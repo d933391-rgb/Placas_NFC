@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bingo - Identificación</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+
+            font-family: Arial, sans-serif;
+
+            background: #f2f2f2;
+
+            color: #222;
+        }
+
+        .card {
+            max-width: 420px;
+
+            margin: 30px auto;
+
+            background: white;
+
+            border-radius: 25px;
+
+            padding: 30px;
+
+            text-align: center;
+
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+
+        .dog-photo {
+            width: 160px;
+            height: 160px;
+
+            object-fit: cover;
+
+            border-radius: 50%;
+
+            border: 5px solid #eee;
+        }
+
+        h1 {
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #666;
+
+            margin-bottom: 25px;
+        }
+
+        .info {
+            text-align: left;
+
+            background: #f7f7f7;
+
+            padding: 15px;
+
+            border-radius: 12px;
+
+            margin-top: 10px;
+        }
+
+        .button {
+            display: block;
+
+            margin-top: 15px;
+
+            padding: 15px;
+
+            border-radius: 12px;
+
+            text-decoration: none;
+
+            color: white;
+
+            background: #222;
+
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 25px;
+
+            font-size: 13px;
+
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <img
+            src="imagenes/Bingo.jpeg"
+            alt="Foto de Bingo"
+            class="dog-photo"
+        >
+
+        <h1>🐶 Bingo </h1>
+
+        <p class="subtitle">
+            ¡Hola! Si me encontraste, ayúdame a volver a casa.
+        </p>
+
+        <div class="info">
+
+            <strong>👤 Dueño</strong>
+            <br>
+            David
+
+        </div>
+
+        <div class="info">
+
+            <strong>📍 Ciudad</strong>
+            <br>
+            Monterrey, Nuevo León
+
+        </div>
+
+        <a
+            class="button"
+            href="tel:+528717884501"
+        >
+            📞 Llamar al dueño
+        </a>
+
+        <a
+            class="button"
+            href="https://wa.me/528717884501"
+        >
+            💬 WhatsApp
+        </a>
+
+        <p class="footer">
+            Identificación mediante NFC 🐾
+        </p>
+
+    </div>
+
+</body>
+</html>

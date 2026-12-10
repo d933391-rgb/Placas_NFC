@@ -2,11 +2,8 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>🐶 Miel - Identificación</title>
-
 
     <style>
         * {
@@ -16,38 +13,28 @@
         body {
             margin: 0;
             padding: 20px;
-
             font-family: Arial, sans-serif;
-
             background: #f7f7f7;
-
             color: #222;
         }
 
         .card {
             max-width: 420px;
-
             margin: 30px auto;
-
             background: #FFC5D5;
-
             border-radius: 25px;
-
             padding: 30px;
-
             text-align: center;
-
             box-shadow: 0 8px 25px rgba(0,0,0,0.12);
         }
 
         .dog-photo {
-            width: 160px;
-            height: 160px;
-
-            object-fit: cover;
-
+            width: 170px;
+            height: 170px;
+            object-fit: contain;       /* Muestra la foto completa sin recortarla */
+            object-position: center;    /* Centra la imagen */
+            background: #fff;           /* Rellena los bordes si la foto no es cuadrada */
             border-radius: 50%;
-
             border: 5px solid #eee;
         }
 
@@ -57,45 +44,31 @@
 
         .subtitle {
             color: #666;
-
             margin-bottom: 25px;
         }
 
         .info {
             text-align: left;
-
             background: #f7f7f7;
-
             padding: 15px;
-
             border-radius: 12px;
-
             margin-top: 10px;
         }
 
         .button {
             display: block;
-
             margin-top: 15px;
-
             padding: 15px;
-
             border-radius: 12px;
-
             text-decoration: none;
-
             color: white;
-
             background: #e44f9c;
-
             font-weight: bold;
         }
 
         .footer {
             margin-top: 25px;
-
             font-size: 13px;
-
             color: #888;
         }
     </style>
@@ -111,26 +84,22 @@
             class="dog-photo"
         >
 
-        <h1> Miel🍯</h1>
+        <h1>Miel 🍯</h1>
 
         <p class="subtitle">
             ¡Hola! Si me encontraste, ayúdame a volver a casa.
         </p>
 
         <div class="info">
-
             <strong>👤 Dueña</strong>
             <br>
             Pamela
-
         </div>
 
         <div class="info">
-
             <strong>📍 Ciudad</strong>
             <br>
             Torreón, Coahuila
-
         </div>
 
         <a
